@@ -1,10 +1,10 @@
 ## Before you start
 * Install [NodeJS](https://nodejs.org/).
-* Install http-server.
+* Install http-server module:
 ```
 npm install -g http-server
 ```
-* Install eslint
+* Install eslint module:
 ```
 npm install -g eslint
 ```
