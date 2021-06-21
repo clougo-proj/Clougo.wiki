@@ -1,7 +1,6 @@
 ## Before you start
 * Install [NodeJS](https://nodejs.org/).
 * Install http-server.
-* (optional) Install VSCode (or your favorite IDE).
 ```
 npm install -g http-server
 ```
@@ -9,6 +8,7 @@ npm install -g http-server
 ```
 npm install -g eslint
 ```
+* (optional) Install [VSCode](https://code.visualstudio.com/) (or your favorite IDE).
 
 ## Building and Testing
 * Clone the repo (one time)
