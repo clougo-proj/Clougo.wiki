@@ -28,7 +28,14 @@ npm run test
 ```
 npm run server
 ```
+* Manual deployment
 
+https://docs.microsoft.com/en-us/azure/app-service/quickstart-html
+
+Example:
+```
+az webapp up --location centralus --name clougo1 --html
+```
 ## Testing Clougo
 * Test Clougo CLI
 ```
